@@ -1,0 +1,23 @@
+.stats-card {
+  background: linear-gradient(90deg, #7b4dff, #4f7cff);
+  color: white;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 110px;
+}
+
+.stats-icon {
+  font-size: 36px;
+}
+
+.stats-card h2 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.stats-card p {
+  font-size: 15px;
+} 
